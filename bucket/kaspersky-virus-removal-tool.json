@@ -1,10 +1,10 @@
 {
-    "version": "26.0.6.0.202612140224",
+    "version": "26.0.6.0.202612151811",
     "description": "Kaspersky's Virus Removal Tool. Scan and disinfect an infected computer from viruses and other types of malicious programs.",
     "homepage": "https://support.kaspersky.com/15674",
     "license": "Freeware",
     "url": "https://devbuilds.s.kaspersky-labs.com/kvrt/latest/full/kvrt.exe#/KVRT.exe",
-    "hash": "f859ed8e902c90aab36ac78bec6f6ca19471d2cd08e3eceaf641ebdc047ac620",
+    "hash": "2e9cbf37cfaf487a93be1abb3f712a35d10460ead18fda44c31e52188576e93f",
     "bin": "KVRT.exe",
     "shortcuts": [
         [
