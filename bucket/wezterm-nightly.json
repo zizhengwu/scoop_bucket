@@ -1,5 +1,5 @@
 {
-    "version": "20261225-040450",
+    "version": "20261226-034411",
     "description": "A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust",
     "homepage": "https://github.com/wez/wezterm",
     "license": {
@@ -20,7 +20,7 @@
         "url": "https://github.com/wez/wezterm/releases/download/nightly/WezTerm-windows-nightly.zip"
     },
     "url": "https://github.com/wez/wezterm/releases/download/nightly/WezTerm-windows-nightly.zip",
-    "hash": "76a790ed93c3b164b9eb8c0e0eaecf5f5b5fa30c76399bca1278ad215e683a88",
+    "hash": "8ba40d6de875aa7eb9e4e7305d23ef08ceb0cf6ecc6eea9854ab6c5803dc0805",
     "installer": {
         "script": [
             "$foldername = (Get-Item $dir\\WezTerm-windows-*).Name",
