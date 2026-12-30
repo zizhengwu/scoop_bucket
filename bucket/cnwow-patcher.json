@@ -1,12 +1,12 @@
 {
-    "version": "1.44.0",
+    "version": "1.45.0",
     "description": "Restores original character models, visual effects, and loading screens in the Chinese World of Warcraft client",
     "homepage": "https://github.com/adavak/CNWoW_Patcher",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/adavak/CNWoW_Patcher/releases/download/v1.44.0/CNWoW_Patcher-v1.44.0.zip",
-            "hash": "dc72cd54b0fc2b7fb134d9b87d01cd5e77b6948431f4ddd871a9775521b571bf"
+            "url": "https://github.com/adavak/CNWoW_Patcher/releases/download/v1.45.0/CNWoW_Patcher-v1.45.0.zip",
+            "hash": "3b0a6294ac951e0bcb125a3736eb60638e99c7c01edcacb16816cc6c48640d93"
         }
     },
     "shortcuts": [
