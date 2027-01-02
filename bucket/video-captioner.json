@@ -1,5 +1,5 @@
 {
-    "version": "2.0.3",
+    "version": "2.0.4",
     "description": "An LLM-powered video subtitle processing assistant, supporting speech recognition, subtitle segmentation, optimization, and translation.",
     "homepage": "https://github.com/WEIFENG2333/VideoCaptioner",
     "license": "GPL-3.0-only",
@@ -9,9 +9,9 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/WEIFENG2333/VideoCaptioner/releases/download/v2.0.3/videocaptioner-2.0.3.tar.gz",
-            "hash": "15fdaa0740eb1d443799153937417ce76624f7e28bf8587af8004ad6f0303d74",
-            "extract_dir": "videocaptioner-2.0.3"
+            "url": "https://github.com/WEIFENG2333/VideoCaptioner/releases/download/v2.0.4/videocaptioner-2.0.4.tar.gz",
+            "hash": "549580b6241d01054f5ad4a856b5d017e19d403b5082110596928b71e3806ac8",
+            "extract_dir": "videocaptioner-2.0.4"
         }
     },
     "pre_install": [
